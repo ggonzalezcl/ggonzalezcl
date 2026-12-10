@@ -6,7 +6,7 @@
 
 Santiago, Chile · Duoc UC · 2026
 
-[![CV digital](https://img.shields.io/badge/CV_digital-cv.systemspickingpos.cl-0f4c75?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cv.systemspickingpos.cl)
+[![CV digital](https://img.shields.io/badge/CV_digital-ggonzalez.cl-0f4c75?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ggonzalez.cl)
 
 </div>
 
@@ -25,14 +25,14 @@ Construyo sistemas completos, de la base de datos al despliegue: aplicaciones we
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| [**POS Picking**](https://cv.systemspickingpos.cl/#proyecto-pos) | Punto de venta con dashboard, predicción de demanda y reposición | Angular · Django REST · MariaDB · ML |
-| [**TV Manager**](https://cv.systemspickingpos.cl/#proyecto-tv) | Controlar a distancia el contenido de pantallas Android TV | React · NestJS · Kotlin · MariaDB |
-| [**Manso Smash**](https://mansosmash.systemspickingpos.cl) | Carta y pedidos en línea con pago Webpay y Flow para una hamburguesería | Next.js · React · TypeScript |
-| [**230 Barber**](https://anty230.systemspickingpos.cl) | Agenda de reservas para una barbería (migrada de PHP a Flask por seguridad) | Flask · MariaDB |
-| [**Generador de informes técnicos**](https://cv.systemspickingpos.cl/#proyecto-pdf) | Informes con fotos en PDF: de 4 horas a 15 minutos | Flutter · Dart |
-| [**Puente Claude ⇄ FL Studio**](https://cv.systemspickingpos.cl/#proyecto-fl) | Controlar FL Studio con IA mediante un servidor MCP por MIDI | Python · MCP · MIDI/SysEx |
+| [**POS Picking**](https://ggonzalez.cl/#proyecto-pos) | Punto de venta con dashboard, predicción de demanda y reposición | Angular · Django REST · MariaDB · ML |
+| [**TV Manager**](https://ggonzalez.cl/#proyecto-tv) | Controlar a distancia el contenido de pantallas Android TV | React · NestJS · Kotlin · MariaDB |
+| [**Manso Smash**](https://mansosmash.ggonzalez.cl) | Carta y pedidos en línea con pago Webpay y Flow para una hamburguesería | Next.js · React · TypeScript |
+| [**230 Barber**](https://anty230.ggonzalez.cl) | Agenda de reservas para una barbería (migrada de PHP a Flask por seguridad) | Flask · MariaDB |
+| [**Generador de informes técnicos**](https://ggonzalez.cl/#proyecto-pdf) | Informes con fotos en PDF: de 4 horas a 15 minutos | Flutter · Dart |
+| [**Puente Claude ⇄ FL Studio**](https://ggonzalez.cl/#proyecto-fl) | Controlar FL Studio con IA mediante un servidor MCP por MIDI | Python · MCP · MIDI/SysEx |
 
-👉 Todos los proyectos, con capturas, el reto y la solución, en **[mi CV digital](https://cv.systemspickingpos.cl)**.
+👉 Todos los proyectos, con capturas, el reto y la solución, en **[mi CV digital](https://ggonzalez.cl)**.
 
 ### Tecnologías
 
@@ -66,6 +66,6 @@ Construyo sistemas completos, de la base de datos al despliegue: aplicaciones we
 
 ### Contacto
 
-📄 [CV en PDF](https://cv.systemspickingpos.cl/cv/Giovanni-Gonzalez-CV-ES.pdf) · 🌐 [cv.systemspickingpos.cl](https://cv.systemspickingpos.cl)
+📄 [CV en PDF](https://ggonzalez.cl/cv/Giovanni-Gonzalez-CV-ES.pdf) · 🌐 [ggonzalez.cl](https://ggonzalez.cl)
 
 <sub>🇬🇧 English version of my CV available on the website (ES/EN switch).</sub>
