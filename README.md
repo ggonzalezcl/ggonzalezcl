@@ -16,7 +16,7 @@ Santiago, Chile · Duoc UC · 2026
 
 Construyo sistemas completos, de la base de datos al despliegue: aplicaciones web, apps móviles, herramientas de escritorio y automatizaciones de datos. Me gusta partir de un problema real (algo que se hace a mano, lento o con errores) y dejarlo resuelto y funcionando en producción.
 
-- 🏢 **Práctica en Walmart Chile (Gobierno de Datos):** indicadores de calidad de datos sobre BigQuery, reportes automáticos con Python y 170 pruebas E2E.
+- 🏢 **Práctica en Walmart Chile (Gobierno de Datos):** indicadores de calidad de datos en BigQuery y automatización de reportes con Python.
 - 🎓 **Proyecto de título:** jefe de proyecto y desarrollador de un sistema POS con predicción de demanda.
 - 🚀 **4 sistemas en producción** desarrollados de forma independiente.
 - 🤖 **Trabajo con IA a diario** (Claude, ChatGPT) para diseñar, programar, revisar y desplegar más rápido, sin dejar de entender cada línea.
